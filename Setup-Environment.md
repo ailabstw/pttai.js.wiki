@@ -2,7 +2,7 @@
 
 * python2, pip
 * node, npm
-* golang
+* golang (>= 1.10)
 
 ## Steps
 
