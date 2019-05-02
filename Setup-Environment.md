@@ -21,4 +21,4 @@ npm start
 
 ### `strings.Builder undefined`
 
-If you faced this problem, please update your golang to version 1.10 or above.
+If you are facing this issue, please update your golang to version 1.10 or above.
