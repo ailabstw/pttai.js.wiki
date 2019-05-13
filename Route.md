@@ -1,14 +1,12 @@
-# Route
-
-## Page
+# Page
 * `/friend` -> `/friend/:friend_id`
 * `/hub` -> `/board/:board_id` -> `/board/:board_id/article/:article_id`
 
 ref: `/src/Routes.js`
 
-## Modal
+# Modal
 
-### Board Related
+## Board Related
 
 * CreateBoardModal       
 * ManageBoardModal       
@@ -16,17 +14,17 @@ ref: `/src/Routes.js`
 * InviteToBoardModal     
 * AddKnownBoardModal     
 
-### Article Related
+## Article Related
 
 * CreateArticleModal     
 * EditArticleModal       
 
-### List-Page Related
+## List-Page Related
 
 * AddFriendModal         
 * BoardActionModal       
 
-### Setting
+## Setting
 
 * SettingMenuModal       
 * FriendSettingMenuModal 
@@ -34,13 +32,13 @@ ref: `/src/Routes.js`
 * ArticleSettingMenuModal
 * CommentSettingMenuModal
 
-### Multi-devices (currently disabled)
+## Multi-devices (currently disabled)
 
 * MultiDeviceModal       
 * AddDeviceModal         
 * AddDeviceScannerModal  
 
-### Other
+## Other
 
 * FirstPopupModal        
 * PrivacySettingModal    
