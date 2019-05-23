@@ -4,8 +4,11 @@
 
 
 # Page
-* `/friend` -> `/friend/:friend_id`
-* `/hub` -> `/board/:board_id` -> `/board/:board_id/article/:article_id`
+* `/friend`
+  * `/friend/:friend_id`
+* `/hub`
+  * `/board/:board_id`
+    * `/board/:board_id/article/:article_id`
 
 ref: `/src/Routes.js`
 
