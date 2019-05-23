@@ -1,7 +1,6 @@
 ## Require
 
-* python2, pip
-* node, npm
+* node, yarn
 * golang (>= 1.10)
 
 ## Steps
