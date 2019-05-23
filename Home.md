@@ -1,1 +1,6 @@
-Welcome to the pttai.js wiki!
+Welcome to the pttai.js wiki.
+
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+
+
