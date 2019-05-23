@@ -12,8 +12,8 @@ go get github.com/ailabstw/go-pttai; cd ${GOPATH}/src/github.com/ailabstw/go-ptt
 
 # setup frontend
 cd .. ; git clone git@gitlab.corp.ailabs.tw:ptt.ai/pttai.js.git ; cd ./pttai.js
-./scripts/setup.sh
-npm start
+yarn
+yarn start
 ```
 
 ## Troubleshooting
