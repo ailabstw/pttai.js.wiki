@@ -1,6 +1,6 @@
 # Arch
 
-![arch of PTT.ai Front-end](https://user-images.githubusercontent.com/6042803/58233094-c023f500-7d6d-11e9-97c9-aa1f1933714c.png)
+![Arch of PTT ai Front-end](https://user-images.githubusercontent.com/6042803/58233223-04af9080-7d6e-11e9-86b1-f3c2cc940052.png)
 
 
 # Page
