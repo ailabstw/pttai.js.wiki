@@ -30,34 +30,42 @@
 
 ```
 {
-    friendList: [{
-      friendID: String,
-      Name: String,
-      Img: String, // base64-encoded image
-      nameCard: {
-        company: String
-      },
-      chatId: String,
-      FriendStatus: Number, // STATUS_ARRAY
+  friendList: [{
+    Name:         String,
+    Img:          String(base64-encoded-image),
+    company:      String,
+    friendID:     String,
+    chatId:       String,
+    FriendStatus: Number, // STATUS_ARRAY in /src/constants/Constants.js
+    isUnread:     Boolean,
 
-      LastSeen: TimeStamp,
-      ArticleCreateTS: TimeStamp,
-      SummaryUpdateTS: TimeStamp,
+    Summary: {
+      type:       Number, // MESSAGE_TYPE_TEXT | MESSAGE_TYPE_INVITE
+      userName:   String,
+      userID:     String,
+      content:    String,
+      updateTS:   Timestamp
+    },
+    joinStatus:   Number // JoinStatusPending | JoinStatusRequested | JoinStatusWaitAccepted | JoinStatusAccepted
+  }],
 
-      SummaryUserID: String,
-      SummaryUserName: String,
+  keyInfo: {
+    userPrivateKey: String,
+    deviceJoinKey: {
+      URL:          String(URL),
+      UpdateTS:     Timestamp,
+      expirePeriod: Number // 86400
+    },
+    friendJoinKey: {
+      URL:          String(URL),
+      UpdateTS:     Timestamp,
+      expirePeriod: Number // 86400
+    }
+  },
 
-      Summary: {
-        type: Number, // MESSAGE_TYPE_TEXT | MESSAGE_TYPE_INVITE
-        value: String
-      },
-      joinStatus: [ JoinStatusPending | JoinStatusRequested | JoinStatusWaitAccepted | JoinStatusAccepted ]
-    }],
-
-    keyInfo: { },
-
-    isLoading: Boolean,
-    noFriend: Boolean,
-    allFriendsLoaded: Boolean
+  isLoading:        Boolean,
+  noFriend:         Boolean,
+  allFriendsLoaded: Boolean
 }
+
 ```
