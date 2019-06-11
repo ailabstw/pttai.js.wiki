@@ -3,13 +3,15 @@
 
 # FriendListPage
 
+## methods
+
 ```
-* getKeyInfo
 * getFriendList
 * getMoreFriendList
+* getKeyInfo
+* clearData
 * addFriend
 * deleteFriend
-* clearData
 ```
 
 ## data
@@ -57,6 +59,21 @@
 ```
 
 # FriendChatPage
+
+
+## methods
+
+```
+* getMessageList
+* getMoreMessageList
+* markChat
+* clearData
+* initParams
+* getFriend
+* postMessage
+* joinBoard
+* deleteFriend
+```
 
 ## data
 
