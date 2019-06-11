@@ -4,26 +4,12 @@
 # FriendListPage
 
 ```
-* get key info
-* get friend list
-* get more friend list
-* get chat summaries
-* add friend
-* delete friend
-
-* _prepend friends
-* _append friends
-* _add new friend
-* _delete friend
+* getKeyInfo
+* getFriendList
+* getMoreFriendList
+* addFriend
+* deleteFriend
 * clearData
-```
-
-## inner
-```
-* getChatSummaries(ChatIds: Array<chat_id>)
-* get all key info
-* preprocess set start loading
-* preprocess set finish loading
 ```
 
 ## data
@@ -68,4 +54,49 @@
   allFriendsLoaded: Boolean
 }
 
+```
+
+# FriendChatPage
+
+## data
+
+```
+{
+  friendId: String, // not used in neither reducer or components, just for memo
+  isLoading: Boolean,
+  noMessage: Boolean,
+  allMessagesLoaded: Boolean,
+  friendData: {
+    ID: String,
+    Name: String,
+    Img: String(base64-encoded),
+    company: String
+  },
+  friendMessages: {
+    lru: Boolean,
+    offset: Number,  // for fetch more message
+    messageList: [{
+      ID:        String,
+      CreateTS:  TimeStamp,
+      CreatorID: String,
+      Status:    Number // STATUS_ARRAY in /src/constants/Constants.js
+      type:      Number // MESSAGE_TYPE_TEXT | MESSAGE_TYPE_INVITE
+      content:   String | Object
+      // if type is MESSAGE_TYPE_TEXT
+      // then content would be String
+      //
+      // if type is MESSAGE_TYPE_INVITE
+      // then content would be Obejct, with these values:
+      // {
+      //   boardId:       String,
+      //   isJoined:      Boolean,
+      //   boardName:     String,
+      //   boardJoinKey:  String,
+      //   keyUpdateTS_T: String,
+      //   keyExpiration: String,
+      // }
+      //
+    }]
+  }
+}
 ```
