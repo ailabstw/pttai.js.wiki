@@ -18,24 +18,28 @@
 
 ```
 {
-  friendList: [{
-    Name:         String,
-    Img:          String(base64-encoded-image),
-    company:      String,
-    friendID:     String,
-    chatId:       String,
-    FriendStatus: Number, // STATUS_ARRAY in /src/constants/Constants.js
-    isUnread:     Boolean,
+  myFriends: {
+    offset: Number,
+    lru: Object,
+    friendList: [{
+      Name:         String,
+      Img:          String(base64-encoded-image),
+      company:      String,
+      friendID:     String,
+      chatId:       String,
+      FriendStatus: Number, // STATUS_ARRAY in /src/constants/Constants.js
+      isUnread:     Boolean,
 
-    Summary: {
-      type:       Number, // MESSAGE_TYPE_TEXT | MESSAGE_TYPE_INVITE
-      userName:   String,
-      userID:     String,
-      content:    String,
-      updateTS:   Timestamp
-    },
-    joinStatus:   Number // JoinStatusPending | JoinStatusRequested | JoinStatusWaitAccepted | JoinStatusAccepted
-  }],
+      Summary: {
+        type:       Number, // MESSAGE_TYPE_TEXT | MESSAGE_TYPE_INVITE
+        userName:   String,
+        userID:     String,
+        content:    String,
+        updateTS:   Timestamp
+      },
+      joinStatus:   Number // JoinStatusPending | JoinStatusRequested | JoinStatusWaitAccepted | JoinStatusAccepted
+    }]
+  }
 
   keyInfo: {
     userPrivateKey: String,
@@ -55,7 +59,6 @@
   noFriend:         Boolean,
   allFriendsLoaded: Boolean
 }
-
 ```
 
 # FriendChatPage
