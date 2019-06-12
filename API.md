@@ -163,12 +163,12 @@
 
 ```
 * getBoardInfo
+* setBoardName
 * getArticleList
 * getMoreArticles
 * markBoard
 * clearData
 * createArticleWithAttachments
-* setBoardName
 * inviteFriend
 * removeMember
 * deleteBoard
@@ -179,5 +179,33 @@
 
 ```
 {
+  boardId:     String,
+  isLoading:   Boolean,
+  noArticle: Boolean,
+  allArticlesLoaded: Boolean
+
+  boardInfo: {
+    ID:        String,
+    BoardType: Number, // BOARD_TYPE_INVALID | BOARD_TYPE_PERSONAL | BOARD_TYPE_PRIVATE | BOARD_TYPE_PUBLIC
+    CreatorID: String,
+    Title:     String
+  },
+
+  boardArticles: {
+    articleList: [{
+      ID:              String,
+      Status:          Number,
+      CreatorName:     String,
+      CreatorImg:      String(base64-encoded)
+      responseNumber:  Number
+      Title:           String,
+      CommentCreateTS: TimeStamp,
+      CreateTS:        TimeStamp,
+      UpdateTS:        TimeStamp,
+      isUnread:        Boolean,
+      summary:         String(html-tag)
+    }]
+  }
 }
+
 ```
