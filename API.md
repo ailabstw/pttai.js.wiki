@@ -63,7 +63,6 @@
 
 # FriendChatPage
 
-
 ## methods
 
 ```
@@ -119,4 +118,23 @@
     }]
   }
 }
+```
+
+# HubPage
+
+## methods
+
+```
+* getBoardList
+* getMoreBoards // currently not used
+* clearData
+* joinBoard
+* setBoardName
+* addBoard
+* deleteBoard
+```
+
+## data
+
+```
 ```
