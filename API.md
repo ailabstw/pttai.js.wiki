@@ -129,9 +129,7 @@
 * getMoreBoards // currently not used
 * clearData
 * joinBoard
-* setBoardName
 * addBoard
-* deleteBoard
 ```
 
 ## data
@@ -156,5 +154,30 @@
     updateAt:    TimeStamp,
     joinStatus:  Number // JoinStatusPending | JoinStatusRequested | JoinStatusWaitAccepted | JoinStatusAccepted
   ]
+}
+```
+
+# BoardPage
+
+## methods
+
+```
+* getBoardInfo
+* getArticleList
+* getMoreArticles
+* markBoard
+* clearData
+* createArticleWithAttachments
+* setBoardName
+* inviteFriend
+* removeMember
+* deleteBoard
+* leaveBoard
+```
+
+## data
+
+```
+{
 }
 ```
