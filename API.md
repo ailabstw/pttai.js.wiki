@@ -137,4 +137,24 @@
 ## data
 
 ```
+{
+  userInfo: {
+    userId: String
+    userName: String
+  },
+  allBoardsLoaded: Boolean,
+  isLoading: Boolean,
+  noBoard: Boolean,
+  boardList: [
+    BoardType:   Number, // BOARD_TYPE_INVALID | BOARD_TYPE_PERSONAL | BOARD_TYPE_PRIVATE,
+    ID:          String,
+    Status:      Number, // STATUS_ARRAY
+    Title:       String,
+    isUnread:    Boolean,
+    CreatorID:   String,
+    creatorName: String,
+    updateAt:    TimeStamp,
+    joinStatus:  Number // JoinStatusPending | JoinStatusRequested | JoinStatusWaitAccepted | JoinStatusAccepted
+  ]
+}
 ```
