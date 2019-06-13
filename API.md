@@ -209,3 +209,24 @@
 }
 
 ```
+
+# ArticlePage
+
+## methods
+
+```
+getArticleInfo
+getArticleContent
+getCommentContent
+markArticle
+clearData
+deleteArticle
+createArticleWithAttachments
+addComment
+deleteComment
+```
+
+## data
+
+```
+```
