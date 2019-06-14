@@ -229,4 +229,33 @@ deleteComment
 ## data
 
 ```
+{
+  boardId:           String,
+  articleId:         String,
+  articleInfo: {
+    ID:              String,
+    Title:           String,
+    CreateTS:        Timestamp,
+    contentHTML:     String(HTML),
+    creator: {
+      id:            String,
+      name:          String,
+      img:           String(base64-encoded),
+    }
+  },
+  allCommentsLoaded: Boolean,
+  isCommentLoading:  Boolean,
+  commentContents: {
+    lru: lruCache,
+    commentContentsList: [
+      creatorId:    String,
+      creatorName:  String,
+      creatorImg:   String(base64-encoded),
+      content:      String,
+      createTS:     Timestamp,
+      status:       Number,
+      subContentId: String,
+    ]
+  }
+}
 ```
